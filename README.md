@@ -53,11 +53,9 @@ My work includes Angular, TypeScript, Firebase/Firestore, server-side rendering 
 
 [Public repository](https://github.com/anaraquel00/raquel-synths) · [Website](https://raquelsynths.com)
 
-### RQS Audiobook — Independent AI Speech Evaluation Project
+### RQS Universe — Published E-books & Story-Inspired Soundtracks
 
-Evaluating AI-generated Brazilian Portuguese narration using HeyGen and Suno. My evaluation criteria include pronunciation, naturalness, pacing, pauses, omissions and fidelity to the source text.
-
-This is practical human-led evaluation of synthetic speech, not a claim of training speech models.
+Author of three e-books published on Amazon Kindle, combining original storytelling with soundtracks inspired by their narratives. This independent creative project connects literature, music production and digital publishing within the RaQuel Synths ecosystem.
 
 ## RQS Open Source & Portfolio
 
