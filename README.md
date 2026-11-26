@@ -1,252 +1,107 @@
 # Ana Raquel de Holanda Barros
 
-### Creative Technology Developer | Angular & TypeScript | Audio Software | Digital Products
+**AI Evaluation & Software QA | AI-Assisted Software Developer | Independent SaaS Founder**
 
-> **From International Relations to software development — through courses, bootcamps, experiments, prototypes and increasingly complex products.**
+Based in Recife, Brazil · Brazilian Portuguese (native) · English (B2) · French (B2)
 
-I am a Brazilian developer based in Pernambuco, with an original academic background in **International Relations** and later technical training in software development.
+[LinkedIn](https://www.linkedin.com/in/ana-raquel-de-holanda) · [RQS Studio](https://studio.raquelsynths.com/app) · [Creative Technology Portfolio](https://raquelsynths.com/creator)
 
-My GitHub is intentionally **not only a showcase of my most recent work**. It also preserves the learning trail that brought me here: early Java exercises, HTML/CSS challenges, JavaScript projects, DIO bootcamps, Spring Boot APIs, Angular training projects, AI experiments, music-technology prototypes and, eventually, the RaQuel Synths ecosystem and RQS Studio.
+## About me
 
-I currently work at the intersection of **software engineering, music and Creative Technology**, but that is the current chapter — not the whole story.
+I am a software developer and independent SaaS founder working at the intersection of AI-assisted software engineering, software quality assurance and creative technology.
 
----
+My hands-on experience includes guiding AI coding agents, reviewing generated code and implementation reports, defining acceptance criteria, investigating software defects and validating changes against human-defined requirements. I focus on reproducible evidence, structured feedback and human oversight rather than treating AI-generated output as proof of correctness.
 
-## 🧭 My Development Journey
+I am interested in remote opportunities in AI coding assistant evaluation, AI response evaluation, AI training and software QA.
 
-### 1. Foundations — Java and programming logic
+## Engineering practice
 
-My structured transition into software development started with Java and object-oriented programming.
+- **AI evaluation:** instruction following, requirements alignment, code and output review, consistency checks, structured feedback and human oversight.
+- **Software QA:** functional testing, smoke and regression checks, acceptance criteria, bug investigation and test evidence.
+- **Product engineering:** full-stack SaaS workflows, authentication, authorization, usage limits and cloud persistence.
+- **Release discipline:** isolated branches, pull requests, staging-first validation, controlled releases and explicit human approval.
+- **Security:** least-privilege principles, secret scanning, separation of public and proprietary assets, and careful handling of credentials and user data.
 
-One of the earliest public repositories in this path is **Academia_Java**, created for exercises and assignments from the first module of my Java training. It documents the stage where I was learning programming fundamentals in Eclipse rather than trying to present polished products.
+> Human-led engineering. AI-assisted implementation. Evidence-based validation.
 
-Representative repositories:
+## Current work
 
-- [Academia_Java](https://github.com/anaraquel00/Academia_Java) — early Java exercises from the Fuctura learning path
-- [Curso_Java](https://github.com/anaraquel00/Curso_Java) — small experimental Java programs
-- [dio-trilha-java-basico](https://github.com/anaraquel00/dio-trilha-java-basico)
-- [TrilhaJavaBasicoPOO](https://github.com/anaraquel00/TrilhaJavaBasicoPOO)
-- [JavaPOOBanco](https://github.com/anaraquel00/JavaPOOBanco)
-- [bootcamp-java-poo](https://github.com/anaraquel00/bootcamp-java-poo)
-- [SudokuGame](https://github.com/anaraquel00/SudokuGame)
+### [RQS Studio](https://studio.raquelsynths.com/app) — MusicTech SaaS
 
-These repositories are **learning artifacts**, not commercial products. I keep them because they show progression.
+**Founder & Software Developer | 2025–present (RaQuel Synths / RQS Studio)**
 
----
+A browser-based audio software product combining Angular and backend audio-processing services. Product areas include:
 
-### 2. Web foundations — Curso em Vídeo
+| Module | Focus |
+| --- | --- |
+| MASTER | Audio mastering, preview and final audio delivery |
+| SPLIT | Stem-separation workflows |
+| BUILD | Setlist editing, audio transitions and authenticated cloud projects |
+| UPLINK | Music-platform links and release discovery tooling |
 
-I later reinforced the web fundamentals through **Curso em Vídeo**, especially HTML5, CSS3, JavaScript and MySQL.
+My engineering work includes end-to-end workflow validation, reviewing AI-assisted changes, investigating cloud storage lifecycle issues, verifying file integrity with SHA-256, staging-first validation of containerized audio-processing services, and developing a separate administration console with restricted access.
 
-This stage produced small exercises and visual projects that are modest compared with my current work but important to the chronology of the transition.
+**Stack:** Angular, TypeScript, RxJS, Web Audio API, Python, Node.js, REST APIs, Supabase/PostgreSQL, Docker and AWS.
 
-Representative repositories:
+The product is actively evolving; new features are subject to implementation and validation. Its commercial source code is private. The public product link is available above.
 
-- [Desafio_Cordel](https://github.com/anaraquel00/Desafio_Cordel)
-- [Projeto_Site_com_iframes](https://github.com/anaraquel00/Projeto_Site_com_iframes)
-- [Projeto_Tela_de_Login](https://github.com/anaraquel00/Projeto_Tela_de_Login)
-- [Html_Css](https://github.com/anaraquel00/Html_Css)
-- [js-developer-pokedex](https://github.com/anaraquel00/js-developer-pokedex)
-- [piano-emulator](https://github.com/anaraquel00/piano-emulator)
+### [RaQuel Synths](https://raquelsynths.com) — Creative Technology Ecosystem
 
-This was the period where browser behavior, layout, responsiveness and JavaScript stopped being abstract concepts and became things I could build and test myself.
+A bilingual creative-technology platform integrating music, editorial content and interactive storytelling.
 
----
+My work includes Angular, TypeScript, Firebase/Firestore, server-side rendering (SSR), prerendering, technical SEO, structured metadata and bilingual content workflows.
 
-### 3. Bootcamps and guided projects — DIO
+[Public repository](https://github.com/anaraquel00/raquel-synths) · [Website](https://raquelsynths.com)
 
-During the next stage I accumulated a large number of guided exercises and bootcamp projects through **DIO**.
+### RQS Audiobook — Independent AI Speech Evaluation Project
 
-Today I do not treat badges or bootcamp quantity as evidence of professional seniority. Their value was different: they gave me repeated exposure to Java, JavaScript, Angular, APIs, Git/GitHub and project structure while I was still building confidence through practice.
+Evaluating AI-generated Brazilian Portuguese narration using HeyGen and Suno. My evaluation criteria include pronunciation, naturalness, pacing, pauses, omissions and fidelity to the source text.
 
-Representative repositories include:
+This is practical human-led evaluation of synthetic speech, not a claim of training speech models.
 
-- [santander-dev-week-2025](https://github.com/anaraquel00/santander-dev-week-2025) — guided Java learning project
-- [angular-blog](https://github.com/anaraquel00/angular-blog)
-- [angular-quizz-buzzfeed](https://github.com/anaraquel00/angular-quizz-buzzfeed)
-- [Barber-Shop-FullStack](https://github.com/anaraquel00/Barber-Shop-FullStack)
-- [Jogo_Detona-Ralph](https://github.com/anaraquel00/Jogo_Detona-Ralph)
-- [Jogo_Memoria](https://github.com/anaraquel00/Jogo_Memoria)
-- [spider-man-multiverses-dio](https://github.com/anaraquel00/spider-man-multiverses-dio)
-- [dio-lab-open-source](https://github.com/anaraquel00/dio-lab-open-source)
+## RQS Open Source & Portfolio
 
-They belong to the **training chapter** of this GitHub profile.
+Independent public projects designed to demonstrate engineering and evaluation skills without exposing proprietary product code, production credentials or real customer data.
 
----
+| Repository | Focus | License | Status |
+| --- | --- | --- | --- |
+| [ai-coding-evaluation-lab](https://github.com/anaraquel00/ai-coding-evaluation-lab) | Reproducible coding tasks, acceptance criteria, AI coding assistant evaluation and test evidence | Apache-2.0 | Foundation complete; MVP planned |
+| [angular-qa-playground](https://github.com/anaraquel00/angular-qa-playground) | Angular functional, regression and accessibility testing | MIT | Foundation complete; implementation planned |
+| [web-audio-playground](https://github.com/anaraquel00/web-audio-playground) | Independent Web Audio API and digital signal processing experiments | MIT (software) | Foundation complete; experiments planned |
+| [engineering-case-studies](https://github.com/anaraquel00/engineering-case-studies) | Technical decisions, root-cause analysis and reproducible engineering case studies | CC BY 4.0 (original documentation and diagrams) | Foundation complete; studies planned |
 
-### 4. Full-stack training — Fuctura Tecnologia
+All four repositories have documented contribution, security and AI-agent governance policies. Their initial foundations were reviewed and merged, with secret scanning performed on the candidate and merged tracked files. They do not yet contain completed applications or benchmark results.
 
-My Fuctura training created a more structured bridge between individual technologies.
+## Technical skills
 
-The **Academia Java** program covered:
+| Area | Technologies and practices |
+| --- | --- |
+| Frontend | Angular, TypeScript, JavaScript, RxJS, Angular Signals, HTML, CSS |
+| Backend & data | Python, Node.js, Express, REST APIs, Supabase, PostgreSQL, Firebase/Firestore |
+| Cloud & DevOps | AWS S3, Lambda, IAM, ECR, CloudWatch, Docker, Git, GitHub |
+| Audio software | Web Audio API, FFmpeg, Demucs, audio processing and LUFS-based workflows |
+| Quality & evaluation | AI code review, functional and regression testing, acceptance criteria, root-cause investigation, staging validation |
+| Technical training | Java, Spring Boot, object-oriented programming, MySQL |
 
-- Java / Object-Oriented Programming
-- PostgreSQL
-- Spring Boot
-- Angular
+## Education & development journey
 
-The public repositories from this period show that transition from isolated exercises toward larger applications.
+My original academic background is in International Relations. After studying French in France, I made a deliberate transition into software development through structured training, bootcamps, guided projects and independent products.
 
-#### Parking Control API
+- **B.A. in International Relations** — Universidade Estácio de Recife (2009)
+- **D.U.E.F. in French Language Studies** — Université d'Orléans, France (2021; Très Bien)
+- **Academia Java — Fuctura Tecnologia** — Java, Spring Boot, PostgreSQL and Angular
+- **DIO** — DevOps and software development training
 
-[parking-control-api](https://github.com/anaraquel00/parking-control-api) is a Spring Boot learning project for parking-space management, with REST endpoints and persistence-oriented backend concepts.
+Selected learning repositories: [Academia_Java](https://github.com/anaraquel00/Academia_Java) · [parking-control-api](https://github.com/anaraquel00/parking-control-api) · [contactura](https://github.com/anaraquel00/contactura) · [angular-blog](https://github.com/anaraquel00/angular-blog) · [dio-lab-open-source](https://github.com/anaraquel00/dio-lab-open-source).
 
-I keep it in the portfolio because it provides concrete evidence of my Java/Spring learning path, while clearly treating it as a **training project**, not a commercial backend.
+My earlier repositories document my learning progression. I distinguish educational exercises and prototypes from current product work and validated engineering outcomes.
 
-#### Contactura
+## Connect
 
-[contactura](https://github.com/anaraquel00/contactura) was developed to learn Angular during the fourth module of the Fuctura training path.
-
-It became an important bridge for me: Angular stopped being only course content and started becoming the framework I wanted to explore in increasingly independent projects.
-
----
-
-### 5. Experiments with AI and creative software
-
-Before RaQuel Synths became the main creative-technology ecosystem, I also experimented with generative AI and small software ideas.
-
-#### Rock Composer AI — discontinued prototype
-
-[rock-composer-ai](https://github.com/anaraquel00/rock-composer-ai) is an early Python / Hugging Face / Gradio prototype for **AI-assisted lyric generation and basic chord progressions**.
-
-It does **not generate audio or complete music**. The project was intentionally discontinued as general-purpose generative AI tools became much more capable for lyric-generation workflows.
-
-I keep it because it documents an early attempt to connect **software + AI + music** — a direction that later became much more important in my work.
-
-Other experimental repositories from this broader period include AI agents, prompt experiments and small automation-oriented ideas. They are part of the exploration phase rather than claims of production AI engineering.
-
----
-
-### 6. MusicTech exploration before RQS Studio
-
-The path toward audio software did not begin directly with RQS Studio.
-
-Repositories such as [ddj-grv6-emulator](https://github.com/anaraquel00/ddj-grv6-emulator), [rqs-player](https://github.com/anaraquel00/rqs-player), [RQS-Player-Pro](https://github.com/anaraquel00/RQS-Player-Pro) and related experiments document a period where my web-development practice increasingly crossed into interfaces and tools inspired by music production and playback.
-
-These experiments helped move my focus from **“building websites about music”** toward **“building software for music workflows.”**
-
----
-
-## 🌐 RaQuel Synths — Creative Technology Web Ecosystem
-
-[RaQuel Synths](https://raquelsynths.com) became the point where many previous threads converged: Angular, storytelling, music, AI-assisted creative workflows, SEO, dynamic content and product experimentation.
-
-The current web ecosystem is built with technologies and patterns including:
-
-- Angular 20
-- TypeScript
-- Firebase / Firestore
-- SSR and prerendering
-- PWA / service worker support
-- dynamic sitemap generation
-- structured SEO metadata and JSON-LD
-- serverless contact and subscription endpoints
-- bilingual PT/EN experiences
-- interactive storytelling and music-related content
-
-**Website:** https://raquelsynths.com  
-**Creative Technology Portfolio:** https://raquelsynths.com/creator  
-**Repository:** https://github.com/anaraquel00/raquel-synths
-
-RaQuel Synths matters to my GitHub story because it was the transition from course-driven projects into a long-running independent product ecosystem.
-
----
-
-## 🎛️ RQS Studio — Current Product Chapter
-
-[RQS Studio](https://studio.raquelsynths.com/app) is the most technically demanding project in my current work, but it is presented here as the **latest chapter of the journey**, not as if everything before it never happened.
-
-RQS Studio combines a browser-facing Angular application with backend audio-processing services.
-
-Current product areas include:
-
-- S3-backed audio upload workflows
-- mastering previews and final master delivery
-- Web Audio A/B comparison
-- setlist creation and rendering
-- stem-separation requests
-- authentication and account state
-- deep-link tooling for music platforms
-
-**Frontend:** Angular 20, TypeScript, RxJS, Angular Signals, Web Audio API, Supabase  
-**Backend / Processing:** Node.js, Express, Python, FFmpeg, Demucs, AWS S3
-
-**Product:** https://studio.raquelsynths.com/app  
-**Frontend repository:** https://github.com/anaraquel00/rqs-daw-frontend  
-**Backend repository:** https://github.com/anaraquel00/rqs-daw-backend
-
-RQS Studio is also where I am gaining practical collaborative-development experience across separate repositories through Pull Requests, code review, integration checks and pre-merge validation.
-
-> The product is evolving toward a B2B SaaS direction, but I intentionally distinguish current capabilities from future requirements such as organization-level tenancy, stronger authorization, full subscription lifecycle handling and observability.
-
----
-
-## 🛠️ Technologies Across the Journey
-
-### Current strongest evidence
-
-`Angular` · `TypeScript` · `RxJS` · `Angular Signals` · `JavaScript` · `Web Audio API` · `Git` · `GitHub`
-
-### Backend / API experience and training
-
-`Node.js` · `Express` · `Python` · `Java` · `Spring Boot` · `REST APIs` · `PostgreSQL` · `MySQL`
-
-### Audio / MusicTech
-
-`FFmpeg` · `Demucs` · `pyloudnorm` · `SoundFile` · `Pedalboard` · `LUFS-based workflows`
-
-### Cloud / product infrastructure
-
-`Firebase` · `Cloud Firestore` · `Supabase` · `AWS S3` · `SSR` · `Prerendering` · `PWA`
-
-The list is intentionally split by **current evidence versus historical learning**. Studying a technology and building a current product with it are not the same thing.
-
----
-
-## 👩‍💻 Who I Am Beyond the Current Stack
-
-My first degree is in **International Relations**, not Computer Science.
-
-I later studied French in France and had professional and volunteer experiences in multicultural environments before making a deliberate transition into software development.
-
-That transition was gradual:
-
-**Java fundamentals → web fundamentals → bootcamps → Spring Boot / databases → Angular → AI experiments → independent web products → MusicTech → RQS Studio.**
-
-I do not want this GitHub profile to erase that path. The early repositories are smaller, sometimes basic and sometimes visibly educational — but they are evidence of how the work evolved.
-
-The goal is not to pretend that a Cordel page, a bootcamp exercise and RQS Studio have the same weight.
-
-The goal is to show the progression honestly.
-
----
-
-## 🤝 Engineering Practice Today
-
-My current development practice increasingly includes:
-
-- Git / GitHub workflows
-- Pull Requests
-- code review
-- integration validation
-- documentation based on repository evidence
-- explicit separation between implemented functionality and roadmap claims
-- careful handling of security and SaaS claims
-- collaboration across frontend and backend codebases
-
-One principle I try to keep consistent:
-
-> **A feature that appears in a UI, a feature that is fully integrated, a server-enforced control and a roadmap idea are four different things.**
-
----
-
-## 📫 Connect
-
-- **LinkedIn:** https://www.linkedin.com/in/ana-raquel-de-holanda
-- **Creative Technology Portfolio:** https://raquelsynths.com/creator
-- **RaQuel Synths:** https://raquelsynths.com
-- **RQS Studio:** https://studio.raquelsynths.com/app
-
----
-
-> **Current professional direction:** Creative Technology · Angular / Frontend Engineering · MusicTech · Audio Software · Product Engineering · SaaS
+- [LinkedIn](https://www.linkedin.com/in/ana-raquel-de-holanda)
+- [GitHub repositories](https://github.com/anaraquel00?tab=repositories)
+- [RQS Studio](https://studio.raquelsynths.com/app)
+- [RaQuel Synths](https://raquelsynths.com)
+- [Creative Technology Portfolio](https://raquelsynths.com/creator)
+
+**Professional focus:** AI coding assistant evaluation · Software QA · AI-assisted software development · Full-stack product engineering · MusicTech.
